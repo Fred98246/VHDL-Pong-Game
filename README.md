@@ -1,4 +1,6 @@
 # VHDL-Pong-Game
-Creating a pong game with VHDL for DE10 Lite FPGA Educational board
+Creating a pong game with VHDL for DE10 Lite FPGA. 
 
-IN PROGRESS...
+Code structure:
+
+
